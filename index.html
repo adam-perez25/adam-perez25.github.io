@@ -70,6 +70,49 @@
 
       <article class="project">
         <div class="project-head">
+          <h3>Early win prediction in League of Legends</h3>
+          <p class="tag">Machine learning</p>
+        </div>
+        <div class="project-body">
+          <p>
+            How early can you tell which team will win a ranked game? I compared logistic regression,
+            KNN, Random Forest and gradient boosting on 25,000 games, splitting by game to avoid data
+            leakage and fixing the model-selection rule before training. Logistic regression reached
+            0.883 ROC-AUC on the held-out test set, reliable from minute 18, about two minutes before the
+            “team with more gold wins” baseline.
+          </p>
+          <ul class="stack">
+            <li>Python</li><li>scikit-learn</li><li>pandas</li><li>Jupyter</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/adam-perez25/lol-early-win-prediction" target="_blank" rel="noopener">Code on GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>UAB The Hack: school timetables</h3>
+          <p class="tag">Hackathon</p>
+        </div>
+        <div class="project-body">
+          <p>
+            Team project for the UAB The Hack 2026 challenge on timetables and rooms at the School
+            of Engineering. Data analysis, timetable proposals built with a constraint solver (OR-Tools CP-SAT) and checked with the organisers’ verifier,
+            an AI assistant that only answers through tools (SQL over the data with DuckDB, and the verifier) and
+            cites the sessions it used, and a dashboard to present the results.
+          </p>
+          <ul class="stack">
+            <li>Python</li><li>OR-Tools (CP-SAT)</li><li>pandas</li><li>DuckDB</li><li>Streamlit</li>
+          </ul>
+          <div class="links">
+            <a href="https://github.com/adam-perez25/sudo-bros-uab-challenge" target="_blank" rel="noopener">Code on GitHub</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
           <h3>PDF Toolkit</h3>
           <p class="tag">Backend</p>
         </div>
