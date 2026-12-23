@@ -80,9 +80,10 @@
             leakage and fixing the model-selection rule before training. Logistic regression reached
             0.883 ROC-AUC on the held-out test set, reliable from minute 18, about two minutes before the
             “team with more gold wins” baseline.
+            I also serve the final model through a small FastAPI web API that takes the state of a game and returns each team’s win probability.
           </p>
           <ul class="stack">
-            <li>Python</li><li>scikit-learn</li><li>pandas</li><li>Jupyter</li>
+            <li>Python</li><li>scikit-learn</li><li>pandas</li><li>FastAPI</li><li>Jupyter</li>
           </ul>
           <div class="links">
             <a href="https://github.com/adam-perez25/lol-early-win-prediction" target="_blank" rel="noopener">Code on GitHub</a>
