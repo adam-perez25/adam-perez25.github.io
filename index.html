@@ -134,6 +134,24 @@
 
       <article class="project">
         <div class="project-head">
+          <h3>Home server</h3>
+          <p class="tag">Infrastructure</p>
+        </div>
+        <div class="project-body">
+          <p>
+            A Debian server at home that runs my own services in Docker, including PDF tools,
+            a study dashboard and my trading bots. I reach them over a private Tailscale network.
+            When I push to main, GitHub Actions runs the tests, builds the image and deploys it
+            to the server, using an SSH key that can only trigger a redeploy.
+          </p>
+          <ul class="stack">
+            <li>Linux</li><li>Docker</li><li>Tailscale</li><li>GitHub Actions</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
           <h3>Study Timer</h3>
           <p class="tag">Desktop app</p>
         </div>
