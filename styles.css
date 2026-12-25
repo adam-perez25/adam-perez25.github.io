@@ -50,6 +50,8 @@ body {
 a { color: var(--link); text-underline-offset: 3px; }
 
 :focus-visible { outline: 3px solid var(--copper); outline-offset: 3px; border-radius: 2px; }
+/* copper is too faint on the pale paper; the board sections keep it */
+main :focus-visible { outline-color: var(--link); }
 
 .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
@@ -116,6 +118,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1; marg
   position: relative;
   width: 100%;
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   align-items: center;
   justify-content: space-between;
   padding-top: 24px;
@@ -136,6 +140,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1; marg
 .navlinks a {
   color: var(--silk-muted);
   text-decoration: none;
+  white-space: nowrap;
   font-family: var(--display);
   font-weight: 500;
   font-size: 1.2rem;
@@ -267,6 +272,11 @@ h2 {
 .contact { padding: 96px 0 104px; }
 .contact h2 { font-size: clamp(3rem, 9vw, 6rem); margin-bottom: 16px; }
 .contact p { color: var(--silk-muted); margin: 0 0 32px; }
+
+/* below this width the traces run behind the hero text */
+@media (max-width: 1100px) {
+  .traces { opacity: .35; }
+}
 
 @media (max-width: 760px) {
   body { font-size: 17px; }
