@@ -280,7 +280,7 @@ h2 {
 
 @media (max-width: 760px) {
   body { font-size: 17px; }
-  .wrap { padding: 0 16px; }
+  .wrap { padding-left: 16px; padding-right: 16px; }
   .navlinks { gap: 14px; }
   .navlinks .lang { padding-left: 14px; }
   .hero { min-height: 0; }
